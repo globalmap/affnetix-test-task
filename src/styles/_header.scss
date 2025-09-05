@@ -1,0 +1,171 @@
+.header {
+  background: $color-gray;
+  padding: 10px 0;
+  position: sticky;
+  z-index: 2;
+
+  .header__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; // дозволяє переносити елементи на маленьких екранах
+    gap: 10px;
+  }
+
+  .logo {
+    height: 40px;
+    cursor: pointer;
+
+    @include respond(tablet) {
+      height: 36px;
+    }
+
+    @include respond(mobile) {
+      height: 28px;
+    }
+  }
+
+  .nav {
+    display: flex;
+    gap: 24px;
+
+    a {
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $color-primary;
+      }
+    }
+
+    @include respond(tablet) {
+      display: none;
+
+      a {
+        font-size: 14px;
+      }
+    }
+
+    @include respond(mobile) {
+      gap: 8px;
+
+      a {
+        font-size: 12px;
+      }
+    }
+  }
+
+  .header__buttons {
+    display: flex;
+    gap: 12px;
+
+    .btn {
+      font-size: 14px;
+      padding: 8px 16px;
+    }
+
+    @include respond(tablet) {
+
+      display: none;
+
+      .btn {
+        font-size: 13px;
+        padding: 6px 14px;
+      }
+    }
+
+    @include respond(mobile) {
+      gap: 6px;
+
+      .btn {
+        font-size: 11px;
+        padding: 5px 10px;
+      }
+    }
+  }
+
+  .burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    span {
+      display: block;
+      height: 2px;
+      background: $color-white;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+
+    @include respond(tablet) {
+      display: flex;
+    }
+  }
+
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .nav--mobile {
+    display: none;
+    flex-direction: column;
+    gap: 16px;
+    background: #111;
+    padding: 16px 0;
+    position: absolute;
+    width: auto;
+    z-index: 100;
+    width: 100%;
+    animation: slideIn 0.3s ease-out;
+
+    a {
+      color: $color-white;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .header__buttons--mobile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      margin-top: 16px;
+
+
+      .btn {
+        font-size: 14px;
+        padding: 8px 16px;
+        text-align: center;
+        width: 80%;
+
+        &.btn--register {
+          background: $color-accent;
+          color: $color-white;
+        }
+
+        &.btn--login {
+          background: $color-primary;
+          color: $color-white;
+        }
+      }
+    }
+
+    &.active {
+      display: flex;
+    }
+  }
+
+}

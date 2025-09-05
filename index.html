@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmobet Landing</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__content">
+      <img src="/src/assets/images/logo.png" alt="Cosmobet logo" class="logo">
+
+      <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">Review</a>
+        <a href="#">Bonus</a>
+        <a href="#">Spins</a>
+      </nav>
+
+      <div class="header__buttons">
+        <button class="btn btn--register">Register</button>
+        <button class="btn btn--login">Log In</button>
+      </div>
+
+      <!-- Burger menu button -->
+      <button class="burger-menu" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Hidden menu for smaller screens -->
+    <nav class="nav nav--mobile">
+      <a href="#">Home</a>
+      <a href="#">Review</a>
+      <a href="#">Bonus</a>
+      <a href="#">Spins</a>
+
+      <div class="header__buttons header__buttons--mobile">
+        <button class="btn btn--register">Register</button>
+        <button class="btn btn--login">Log In</button>
+      </div>
+    </nav>
+
+
+  </header>
+
+
+  <main>
+    <section class="content container">
+      <h1>Cosmobet Casino</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+      <div class="banner">
+        <picture>
+          <source media="(max-width: 400px)" srcset="/src/assets/images/banner-mobile.jpg">
+          <source media="(max-width: 768px)" srcset="/src/assets/images/banner-tablet.jpg">
+          <img src="/src/assets/images/banner-desktop.jpg" alt="Banner">
+        </picture>
+        <div class="banner__overlay">
+          <h2>Free Bonus</h2>
+          <button class="btn btn--cta">Get Bonus</button>
+        </div>
+      </div>
+
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio, expedita rerum. Neque dicta, eaque repellendus
+        dolorum cumque blanditiis commodi quisquam, deserunt omnis aut nesciunt debitis necessitatibus alias nobis sint
+        itaque!
+        Ab ut inventore praesentium expedita delectus minima beatae vitae natus quaerat incidunt accusantium nulla
+        necessitatibus sit perferendis obcaecati, ducimus unde ratione, nam veniam, nesciunt ea. Reiciendis fugit
+        veritatis voluptatem exercitationem.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <nav>
+        <a href="#">Contacts</a>
+        <a href="#">Rules</a>
+        <a href="#">FAQ</a>
+      </nav>
+      <div class="footer__payments">
+        <img src="/src/assets/icons/visa.png" alt="Visa">
+        <img src="/src/assets/icons/mastercard.svg" alt="Maestro">
+        <img src="/src/assets/icons/skrill.svg" alt="Skrill">
+      </div>
+      <p>© 2025 cosmobet.com</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

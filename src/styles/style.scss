@@ -1,0 +1,63 @@
+@import 'variables';
+@import 'mixins';
+@import 'header';
+@import 'banner';
+@import 'content';
+@import 'footer';
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  font-family: $font-main;
+  background: $color-bg;
+  color: $color-white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+a {
+  color: $color-white;
+  text-decoration: none;
+
+  &:hover {
+    color: $color-primary;
+  }
+}
+
+.btn {
+  height: 100%;
+  padding: 10px 20px;
+  border: none;
+  border-radius: .5333rem;
+  cursor: pointer;
+  font-weight: bold;
+  line-height: 2.1333rem;
+  font-size: .8rem;
+  padding: 0 .63rem;
+  margin: 0;
+  transition: 0.3s;
+
+  &--login {
+    background: $color-primary;
+    color: $color-bg;
+  }
+
+  &--register {
+    background: $color-accent;
+    color: $color-white;
+  }
+
+  &--cta {
+    background: $color-primary;
+    color: $color-bg;
+    font-size: 18px;
+  }
+}
